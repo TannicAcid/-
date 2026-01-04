@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+minneapple_env/
+venv/
+env/
+.env
+
+# MATLAB
+*.asv
+*.autosave
+*.mat
+# Uncomment the following line if you want to track .mat files (e.g. data or small models)
+# !*.mat
+
+# IDE
+.trae/
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Large Files & Models
+*.pth
+*.onnx
+*.h5
+
+# Datasets
+minne-apple-segmentation/
+MinneApple-master/data/
+# If MinneApple-master is a submodule or just code, keep it, but ignore its data/cache.
+MinneApple-master/__pycache__/
+Code/Data/
+
+# Generated Images / Temporary Files
+Images/temp_*.png
+Images/inference_result.png
+Images/*.bak
+要求.txt
